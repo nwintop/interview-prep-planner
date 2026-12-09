@@ -4,7 +4,7 @@ description: Use when the user names a job role and wants to prepare for or crac
 license: MIT
 metadata:
   author: nwintop
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Interview Prep Planner
@@ -50,8 +50,16 @@ Write the plan as a document. Use whatever document format your environment supp
 5. **Top questions**: 15-25 likely questions grouped as Technical / Role-specific, Scenario or Case, Behavioural and HR. For each, give a short model answer or the points to cover. Use the STAR method (Situation, Task, Action, Result) for behavioural questions.
 6. **Worked example**: for mid-level and senior roles, include one fully worked answer to the hardest round (e.g. a system design or case study), so the user can see what a strong answer looks like.
 7. **Free resources**: 5-8 trusted, free learning resources (official docs, well-known courses or YouTube channels, practice sites). Only include resources you verified exist.
-8. **Resume and LinkedIn tips**: specific to this role, including keywords to include.
-9. **Day-before checklist**: logistics, documents, questions to ask the interviewer, salary research.
+8. **Top paid courses and books**: 5-8 paid options from popular platforms (e.g. Udemy, Coursera, DataCamp, Pluralsight, Educative, O'Reilly, well-known interview books), ranked by popularity and reviews. Present them as a table with: name, platform, rating (and number of ratings), number of students, best for, and which days of the plan it supports.
+   - Look up current ratings and enrolment numbers; never invent them. If you cannot verify a number, write "not verified".
+   - Rank by a mix of rating AND number of ratings. A 4.9 from 20 ratings is weaker evidence than a 4.5 from 3,000. Flag courses with few ratings.
+   - Prefer courses updated in the last 1-2 years, and say when one looks outdated.
+   - Mention honest drawbacks from reviews (e.g. too basic for experienced people, outdated labs).
+   - Match the user's level and timeline: for short timelines, recommend specific sections to watch rather than a whole 40-hour course, and name the single best pick.
+   - Do not list prices as fixed facts, since they change often. You may note that platforms like Udemy run frequent sales.
+   - Make clear the free resources are enough on their own; paid options are optional.
+9. **Resume and LinkedIn tips**: specific to this role, including keywords to include.
+10. **Day-before checklist**: logistics, documents, questions to ask the interviewer, salary research.
 
 Keep language simple and direct. Prefer tables and checklists so the plan is easy to follow.
 
