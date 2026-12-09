@@ -20,7 +20,7 @@ and it will:
    - day-by-day plan with weekly checkpoints
    - 15–25 likely questions with model answers (STAR for behavioural)
    - a worked example for the hardest round (mid/senior roles)
-   - free resources, plus top paid courses and books ranked by ratings and enrolments
+   - free resources, plus the top 2 paid Udemy courses ranked by ratings and enrolments
    - resume & LinkedIn keywords, day-before checklist
 4. **Run a mock interview** — one question at a time, scored out of 10 with a stronger sample answer, then an overall report.
 
